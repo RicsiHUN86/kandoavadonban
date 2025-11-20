@@ -1,8 +1,8 @@
 {
-  "name": "aternos-discord-bot",
+  "name": "kandoavadonban",
   "version": "1.0.0",
+  "description": "Discord bot Aternos szerver indításához",
   "main": "index.js",
-  "license": "MIT",
   "scripts": {
     "start": "node index.js"
   },
