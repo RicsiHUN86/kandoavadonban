@@ -1,0 +1,14 @@
+{
+  "name": "aternos-discord-bot",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "aternos": "^3.5.0",
+    "dotenv": "^16.4.0"
+  }
+}
