@@ -55,7 +55,7 @@ client.on("interactionCreate", async (interaction) => {
         });
 
         try {
-            // Aternos API cookie-val
+            
             const account = new Aternos({
                 cookies: {
                     ATERNOS_SESSION: process.env.ATERNOS_SESSION,
@@ -84,3 +84,4 @@ client.on("interactionCreate", async (interaction) => {
 // ─────────────────────────────────────────
 
 client.login(process.env.TOKEN);
+
